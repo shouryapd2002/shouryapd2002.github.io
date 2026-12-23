@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shourya Prasad portfolio</title>
+<meta name="claude:search" content="A business analytics and insights portfolio presented like a premium consultancy website. Visitors read data analysis case studies structured as business problem, objective, methodology, findings, recommendations and impact, alongside experience, capabilities and contact details. Deep navy design with teal accents, executive KPI cards and analytical charts, similar to a business intelligence firm's site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1420;--bg2:#0f1c2b;--card:#132335;--line:#22374d;--ink:#eaf0f5;--mute:#9db0c2;--dim:#6f849a;--teal:#3cc4bf;--blue:#5e8fd1;--rose:#e07a7a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+a{color:var(--teal)}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mute);font-size:17px;max-width:64ch}
+.k{color:var(--teal);font-size:14px;font-weight:600;margin:0 0 14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(10,20,32,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;padding:14px max(5vw,16px);flex-wrap:wrap}
+.brand{font-family:"Instrument Serif",serif;font-size:24px;color:var(--ink);text-decoration:none;margin-right:auto}
+.brand span{color:var(--teal)}
+nav .links{display:flex;gap:22px;flex-wrap:wrap}
+nav .links a{color:var(--mute);text-decoration:none;font-size:14px;padding:10px 0}
+nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
+.cta{background:var(--teal);color:#06201f!important;padding:10px 18px!important;border-radius:999px;font-weight:600}
+@media(max-width:760px){nav .links a:not(.cta){display:none}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap" style="padding-inline:0">
+    <a class="brand" href="#top">Shourya Prasad<span>.</span></a>
+    <div class="links">
+      <a href="#approach">Approach</a>
+      <a href="#work">Case studies</a>
+      <a href="#experience">Experience</a>
+      <a href="#capabilities">Capabilities</a>
+      <a class="cta" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{background:radial-gradient(1200px 600px at 85% 10%,#14324a 0%,transparent 60%),linear-gradient(180deg,#0a1420,#0c1826);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(44px,6.2vw,80px);letter-spacing:-.01em}
+.hero h1 em{color:var(--mute)}
+.hero .tag{font-size:19px;color:var(--ink);margin:22px 0 10px;font-weight:500}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 30px;padding:0;list-style:none}
+.pills li{border:1px solid var(--line);color:var(--mute);border-radius:999px;padding:6px 14px;font-size:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.btn.p{background:var(--teal);color:#06201f}
+.btn.s{border:1px solid var(--line);color:var(--ink)}
+.btn:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.dash{background:linear-gradient(160deg,#13263a,#0e1b2a);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);animation:rise .9s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.dhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:10px;flex-wrap:wrap}
+.dhead b{font-weight:600;font-size:14px}
+.dhead span{font-size:13px;color:var(--dim)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi small{display:block;color:var(--dim);font-size:13px;line-height:1.3}
+.kpi strong{display:block;font-size:clamp(20px,2.2vw,26px);font-weight:600;margin-top:4px}
+.kpi i{font-style:normal;font-size:13px;color:var(--teal)}
+.kpi i.bad{color:var(--rose)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10px;margin-top:10px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.panel h4{margin:0 0 10px;font-size:13px;font-weight:600;color:var(--mute)}
+#trend{width:100%;height:150px;display:block}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.bar div{height:10px;border-radius:6px;background:#1c3148;overflow:hidden}
+.bar div i{display:block;height:100%;border-radius:6px;background:var(--teal);animation:grow 1.2s ease-out both}
+.bar div i.r{background:var(--rose)}
+.bar b{color:var(--ink);font-weight:600;text-align:right}
+@keyframes grow{from{width:0}}
+.regions{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;align-items:end;height:92px;margin-top:4px}
+.regions div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%;font-size:13px;color:var(--dim)}
+.regions span{display:block;width:100%;border-radius:5px 5px 0 0;background:var(--blue);animation:up 1.2s ease-out both}
+.regions div:first-child span{background:var(--teal)}
+@keyframes up{from{height:0}}
+.note{font-size:13px;color:var(--dim);margin:12px 0 0}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.dgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.hi{color:var(--teal);font-size:18px;font-weight:500;margin:0 0 10px}
+.role-line{font-size:clamp(20px,2.2vw,26px);color:var(--ink);margin:18px 0 18px;font-weight:300}
+.role-line b{font-weight:600}
+.prof{background:linear-gradient(160deg,#13263a,#0e1b2a);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,34px);box-shadow:0 40px 80px -30px rgba(0,0,0,.6);animation:rise .9s ease-out both}
+.ptop{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.mono{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#4fd6d0,#1b6f7a);font-family:"Instrument Serif",serif;font-size:38px;color:#04201f;flex:none}
+.ptop h2{font-size:32px}
+.ptop p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:14px;color:var(--ink);background:#163a3c;border-radius:999px;padding:7px 14px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(60,196,191,.25)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:22px 0 0;border-top:1px solid var(--line)}
+.facts div{padding:14px 0;border-bottom:1px solid var(--line)}
+.facts div:nth-child(odd){padding-right:14px}
+.facts small{display:block;color:var(--dim);font-size:13px}
+.facts strong{font-weight:500;font-size:15px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.tools span{font-size:13px;background:#1a2e44;border-radius:6px;padding:4px 9px}
+.feat .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center}
+.feat h2{font-size:clamp(38px,5vw,64px)}
+.feat h2 em{color:var(--mute)}
+@media(max-width:900px){.feat .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.facts{grid-template-columns:minmax(0,1fr)}.facts div:nth-child(odd){padding-right:0}}
+</style>
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <p class="hi">Hi, I'm</p>
+      <h1>Shourya Prasad.</h1>
+      <p class="role-line"><b>Data Analyst</b> turning data into decisions.</p>
+      <p class="lead">I transform raw data into meaningful insights, uncover business opportunities, and help organisations make smarter, evidence-based decisions. For the past two years I've worked as a Data Analyst on a Google cross-workforce program, designing KPI dashboards, automating reporting and presenting recommendations to clients in quarterly business reviews.</p>
+      <ul class="pills">
+        <li>Business intelligence</li><li>Data-driven decisions</li><li>Performance analysis</li><li>Strategic recommendations</li><li>Analytical problem-solving</li>
+      </ul>
+      <div class="btns">
+        <a class="btn p" href="#contact">Get in touch</a>
+        <a class="btn s" href="#work">View case studies</a>
+      </div>
+    </div>
+
+    <aside class="prof" aria-label="Profile summary">
+      <div class="ptop">
+        <div class="mono" aria-hidden="true">SP</div>
+        <div><h2>Shourya Prasad</h2><p>Data Analyst · Business Intelligence &amp; Insights</p></div>
+      </div>
+      <span class="status"><i></i>Open to roles · available immediately</span>
+      <div class="facts">
+        <div><small>Based in</small><strong>Gurugram, India</strong></div>
+        <div><small>Experience</small><strong>2 years</strong></div>
+        <div><small>Most recently</small><strong>Highspring · Google program</strong></div>
+        <div><small>Education</small><strong>B.Tech, Artificial Intelligence</strong></div>
+      </div>
+      <div class="tools"><span>SQL</span><span>Power BI</span><span>Python</span><span>Advanced Excel</span><span>Tableau</span><span>Looker Studio</span><span>PostgreSQL</span></div>
+    </aside>
+  </div>
+</header>
+
+<section class="band feat" aria-label="Featured insight" style="border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div>
+      <p class="k">Featured insight</p>
+      <h2>Beyond the Numbers.<br><em>Into the Insights.</em></h2>
+      <p class="lead" style="margin-top:18px">In 97,905 marketplace orders, late delivery turned out to be the single biggest driver of poor ratings, cutting the average review from 4.29 to 2.27 stars.</p>
+      <a class="btn s" style="margin-top:22px" href="#olist">Read the Olist case study</a>
+    </div>
+
+    <figure class="dash" style="margin:0" aria-label="Executive overview dashboard from the Olist e-commerce case study">
+      <div class="dhead"><b>Executive overview · Olist marketplace</b><span>Jan 2017 – Aug 2018</span></div>
+      <div class="kpis">
+        <div class="kpi"><small>Valid orders</small><strong>97,905</strong><i>20 months</i></div>
+        <div class="kpi"><small>GMV</small><strong>R$13.45M</strong><i>+138% YoY</i></div>
+        <div class="kpi"><small>Late deliveries</small><strong>6.8%</strong><i class="bad">2.27★ vs 4.29★</i></div>
+        <div class="kpi"><small>Top 10% sellers</small><strong>67%</strong><i class="bad">of GMV</i></div>
+      </div>
+      <div class="dgrid">
+        <div class="panel">
+          <h4>Monthly GMV trend</h4>
+          <svg id="trend" role="img" aria-label="GMV rises through 2017, peaks at Black Friday, then levels off in 2018"></svg>
+        </div>
+        <div class="panel">
+          <h4>Review score by delivery</h4>
+          <div class="bars">
+            <div class="bar"><span>On time</span><div><i style="width:85.8%"></i></div><b>4.29</b></div>
+            <div class="bar"><span>Late</span><div><i class="r" style="width:45.4%"></i></div><b>2.27</b></div>
+          </div>
+          <h4 style="margin-top:16px">GMV by customer region</h4>
+          <div class="regions">
+            <div><span style="height:65%"></span>SE</div>
+            <div><span style="height:16%"></span>S</div>
+            <div><span style="height:10%"></span>NE</div>
+            <div><span style="height:6%"></span>CW</div>
+            <div><span style="height:3%"></span>N</div>
+          </div>
+        </div>
+      </div>
+      <p class="note">KPI cards, review scores and the Southeast 65% share are from the Olist case study. The trend line's shape and the other regional bars are illustrative sample data.</p>
+    </figure>
+  </div>
+</section>
+
+<style>
+.stats{background:var(--bg2);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stat strong{display:block;font-family:"Instrument Serif",serif;font-size:clamp(40px,5vw,60px);font-weight:400;color:var(--teal);line-height:1}
+.stat span{color:var(--mute);font-size:15px}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats band" style="padding-block:44px" aria-label="Track record">
+  <div class="wrap">
+    <div class="stat"><strong>2 yrs</strong><span>analysing performance on a Google cross-workforce program</span></div>
+    <div class="stat"><strong>~45%</strong><span>less manual reporting effort through SQL and Python automation</span></div>
+    <div class="stat"><strong>5+</strong><span>workstreams tracked through KPI dashboards and reports</span></div>
+    <div class="stat"><strong>40k+</strong><span>AI-generated responses evaluated every week</span></div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:40px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.step{background:var(--bg);padding:26px 22px}
+.step h3{font-size:28px;margin-bottom:10px}
+.step p{color:var(--mute);margin:0;font-size:15px}
+.step b{display:block;color:var(--teal);font-size:13px;font-weight:600;margin-bottom:14px}
+.sec h2{font-size:clamp(36px,4.6vw,56px);max-width:18ch}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="approach">
+  <div class="wrap">
+    <p class="k">Approach</p>
+    <h2>Every analysis starts with a business question, not a chart.</h2>
+    <p class="lead" style="margin-top:18px">Dashboards support the story. They are not the story. Each engagement moves from the decision that needs making to the evidence that should inform it.</p>
+    <div class="steps">
+      <div class="step"><b>Frame</b><h3>Ask the right question</h3><p>Translate stakeholder goals into measurable questions, KPIs and a clear definition of success.</p></div>
+      <div class="step"><b>Prepare</b><h3>Make the data trustworthy</h3><p>Audit, clean and model data in Python and SQL, then reconcile totals back to source.</p></div>
+      <div class="step"><b>Analyse</b><h3>Find what moves the metric</h3><p>Trends, cohorts, segmentation and root causes that explain performance, not just describe it.</p></div>
+      <div class="step"><b>Advise</b><h3>Recommend the next move</h3><p>Turn findings into prioritised actions, sized where the data allows, and present them to decision-makers.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#work{background:var(--bg2);border-block:1px solid var(--line)}
+.jump{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 8px}
+.jump a{border:1px solid var(--line);border-radius:999px;padding:10px 16px;color:var(--ink);text-decoration:none;font-size:14px}
+.jump a:hover,.jump a:focus-visible{border-color:var(--teal);color:var(--teal)}
+.case{margin-top:56px;padding-top:44px;border-top:1px solid var(--line)}
+.chead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.chead h3{font-size:clamp(32px,4vw,48px)}
+.chead .meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.chead .meta span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:13px;color:var(--mute)}
+.sub{color:var(--mute);margin:12px 0 0;font-size:17px;max-width:60ch}
+.cbody{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;margin-top:32px}
+.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.part{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.part h4{margin:0 0 8px;font-size:13px;font-weight:600;color:var(--teal)}
+.part p,.part li{color:var(--mute);font-size:15px;margin:0}
+.part ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.part.wide{grid-column:1/-1}
+.viz{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px;align-self:start}
+.viz h4{margin:0 0 4px;font-size:15px;font-weight:600}
+.viz .cap{color:var(--dim);font-size:13px;margin:0 0 18px}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.big div{border-top:1px solid var(--line);padding-top:10px}
+.big strong{display:block;font-family:"Instrument Serif",serif;font-size:36px;font-weight:400;color:var(--ink);line-height:1.1}
+.big span{font-size:13px;color:var(--dim)}
+.repo{display:inline-block;margin-top:18px;font-size:14px;font-weight:600;text-decoration:none}
+.repo:hover{text-decoration:underline}
+.flag{font-size:13px;color:var(--dim);margin:12px 0 0}
+@media(max-width:900px){.chead,.cbody{grid-template-columns:minmax(0,1fr)}.chead .meta{justify-content:flex-start}}
+@media(max-width:560px){.parts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="work">
+  <div class="wrap">
+    <p class="k">Case studies</p>
+    <h2>Four business questions, answered with evidence.</h2>
+    <div class="jump">
+      <a href="#olist">Olist e-commerce</a>
+      <a href="#customer">Retail customer behaviour</a>
+      <a href="#fibc">Manufacturing sales &amp; production</a>
+      <a href="#adsi">Public safety: ADSI 2024</a>
+    </div>
+
+    <article class="case" id="olist">
+      <div class="chead">
+        <div>
+          <h3>Late deliveries, not demand, are the biggest threat to Olist's growth</h3>
+          <p class="sub">What 97,905 real marketplace orders reveal about growth, delivery, retention and seller risk.</p>
+        </div>
+        <div class="meta"><span>E-commerce marketplace</span><span>Python</span><span>PostgreSQL</span><span>Power BI</span></div>
+      </div>
+      <div class="cbody">
+        <div class="parts">
+          <div class="part"><h4>Business problem</h4><p>Olist grew fast in 2017–2018, but leadership couldn't see what protects that growth and what puts it at risk across delivery, customers and sellers.</p></div>
+          <div class="part"><h4>Objective</h4><p>Show where to invest in logistics, retention and seller management to protect growth and lift customer satisfaction.</p></div>
+          <div class="part wide"><h4>Data &amp; methodology</h4><p>8 related Kaggle tables (real, anonymised). Python audit found 10 data quality issues, each fixed by a documented rule in PostgreSQL with no rows deleted or imputed. A medallion pipeline (raw → staging → star schema of 3 facts and 4 dimensions) feeds 26 business SQL queries, cohort and RFM views, and a 5-page Power BI dashboard with about 70 DAX measures. GMV reconciles to raw data exactly.</p></div>
+          <div class="part wide"><h4>Key findings</h4><ul>
+            <li>GMV grew 138% year on year, but has levelled off since January 2018. Southeast customers bring 65% of GMV.</li>
+            <li>6.8% of orders arrive late, scoring 2.27 stars vs 4.29 on time, causing about 28% of all 1–2 star reviews.</li>
+            <li>Late orders spend 27.9 days with the carrier vs 8.0, and late rates reach 21.5% in Alagoas.</li>
+            <li>97% of customers buy only once. The top 10% of sellers bring 67% of GMV, and 119 high-volume sellers at risk carry 17% of it.</li>
+            <li>Freight adds 48.5% to orders under R$50 vs 6.2% over R$500.</li>
+          </ul></div>
+          <div class="part"><h4>Business recommendations</h4><ul>
+            <li>Make on-time delivery the top operations KPI and review carriers into the North and Northeast.</li>
+            <li>Set a 3-day seller dispatch target and coach the 119 at-risk sellers first.</li>
+            <li>Launch a second-order programme for ~21,000 lapsed high-value customers (R$5.6M past GMV).</li>
+            <li>Test a free-shipping threshold for orders under R$50.</li>
+          </ul></div>
+          <div class="part"><h4>Business impact</h4><p>Sized opportunity: halving late deliveries would remove about 1,800 bad reviews over 20 months. This is a portfolio analysis on public data, so impact is estimated, not measured in production.</p></div>
+        </div>
+        <div class="viz">
+          <h4>Where satisfaction is lost</h4>
+          <p class="cap">Average review score and time with the carrier</p>
+          <div class="bars">
+            <div class="bar"><span>On time ★</span><div><i style="width:85.8%"></i></div><b>4.29</b></div>
+            <div class="bar"><span>Late ★</span><div><i class="r" style="width:45.4%"></i></div><b>2.27</b></div>
+            <div class="bar"><span>Carrier, on time</span><div><i style="width:28.7%"></i></div><b>8.0d</b></div>
+            <div class="bar"><span>Carrier, late</span><div><i class="r" style="width:100%"></i></div><b>27.9d</b></div>
+          </div>
+          <div class="big">
+            <div><strong>+138%</strong><span>GMV year on year</span></div>
+            <div><strong>28%</strong><span>of 1–2★ reviews caused by lateness</span></div>
+            <div><strong>97%</strong><span>of customers buy once</span></div>
+            <div><strong>67%</strong><span>of GMV from top 10% of sellers</span></div>
+          </div>
+          <a class="repo" href="https://github.com/shouryapd2002/O-list-Brazillian-E-Commerce">View the full case study on GitHub →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="customer">
+      <div class="chead">
+        <div>
+          <h3>Most loyal shoppers aren't subscribed, and that's the growth lever</h3>
+          <p class="sub">Retail revenue and loyalty insights from 3,900 customer purchases.</p>
+        </div>
+        <div class="meta"><span>Retail</span><span>Python</span><span>PostgreSQL</span><span>Power BI</span></div>
+      </div>
+      <div class="cbody">
+        <div class="parts">
+          <div class="part"><h4>Business problem</h4><p>A retailer needed to understand how customers buy, which segments drive revenue, and how discounts and subscriptions shape loyalty.</p></div>
+          <div class="part"><h4>Objective</h4><p>Identify where subscription and discount strategy could grow repeat revenue from the existing customer base.</p></div>
+          <div class="part wide"><h4>Data &amp; methodology</h4><p>3,900 retail purchases cleaned in pandas, with missing ratings imputed by category median and new age-group and purchase-frequency features. Data loaded into PostgreSQL and analysed through 10 business SQL queries, then presented in a Power BI dashboard on revenue, discounts, subscriptions and loyalty segments.</p></div>
+          <div class="part"><h4>Key findings</h4><ul>
+            <li>2,518 frequent buyers, 72% of them, are not subscribed.</li>
+            <li>Only 2% of customers are new, so growth depends on the existing base.</li>
+          </ul></div>
+          <div class="part"><h4>Business recommendations</h4><ul>
+            <li>Convert frequent non-subscribers with a targeted subscription offer.</li>
+            <li>Rework discounts toward loyalty and subscription rather than blanket price cuts.</li>
+          </ul></div>
+          <div class="part wide"><h4>Business impact</h4><p>Portfolio analysis. Impact was not measured, but the subscription gap identifies a clear, addressable segment for a retention campaign.</p></div>
+        </div>
+        <div class="viz">
+          <h4>The unsubscribed loyal base</h4>
+          <p class="cap">Share of frequent buyers by subscription status</p>
+          <div class="bars">
+            <div class="bar"><span>Not subscribed</span><div><i style="width:72%"></i></div><b>72%</b></div>
+            <div class="bar"><span>Subscribed</span><div><i style="width:28%;background:var(--blue)"></i></div><b>28%</b></div>
+            <div class="bar"><span>New customers</span><div><i class="r" style="width:2%"></i></div><b>2%</b></div>
+          </div>
+          <div class="big">
+            <div><strong>3,900</strong><span>purchases analysed</span></div>
+            <div><strong>2,518</strong><span>frequent buyers not subscribed</span></div>
+          </div>
+          <a class="repo" href="https://github.com/shouryapd2002/Customer-Behavior-Analysis">View on GitHub →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="fibc">
+      <div class="chead">
+        <div>
+          <h3>One management view of sales and the shop floor for a bulk-bag manufacturer</h3>
+          <p class="sub">Sales, margin, dispatch and production performance for an FIBC manufacturer.</p>
+        </div>
+        <div class="meta"><span>Manufacturing</span><span>Python</span><span>Google Sheets</span><span>Looker Studio</span></div>
+      </div>
+      <div class="cbody">
+        <div class="parts">
+          <div class="part"><h4>Business problem</h4><p>Reporting lived in Excel, so management had no single view of how sales, margins, on-time dispatch and production output were performing.</p></div>
+          <div class="part"><h4>Objective</h4><p>Give management one dashboard to track commercial and operational KPIs against targets, by market, product and machine.</p></div>
+          <div class="part wide"><h4>Data &amp; methodology</h4><p>A three-table data model built in Python, modelled on an FIBC manufacturer's products and process: 2,503 sales orders and 25,000+ shift-level production records across 14 machines and 3 shifts (Jan 2025 – Nov 2026), plus monthly targets. Cleaned in Google Sheets and visualised in Looker Studio.</p></div>
+          <div class="part"><h4>What the dashboard surfaces</h4><ul>
+            <li>Net revenue, gross margin and target attainment by domestic and export markets.</li>
+            <li>On-time dispatch and delay days by customer and product grade.</li>
+            <li>Output attainment, downtime, wastage and bag rejections by shift and machine.</li>
+          </ul></div>
+          <div class="part"><h4>Business recommendations</h4><p>Built to let management spot underperforming machines, shifts and markets at a glance, and act on dispatch delays and wastage before they hit margin.</p></div>
+          <div class="part wide"><h4>Business impact</h4><p>Built as a management-facing assessment. The data is simulated, so no business impact is claimed.</p></div>
+        </div>
+        <div class="viz">
+          <h4>KPI coverage</h4>
+          <p class="cap">What the dashboard tracks</p>
+          <div class="big" style="margin-top:0">
+            <div><strong>2,503</strong><span>sales orders</span></div>
+            <div><strong>25k+</strong><span>shift-level production records</span></div>
+            <div><strong>14</strong><span>machines across 3 stages</span></div>
+            <div><strong>3</strong><span>shifts a day, Mon–Sat</span></div>
+          </div>
+          <p class="flag">Simulated data modelled on a real manufacturing process.</p>
+          <a class="repo" href="https://github.com/shouryapd2002/FIBC-Insights-Dashboard">View on GitHub →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="adsi">
+      <div class="chead">
+        <div>
+          <h3>Mapping where accidental deaths concentrate across India</h3>
+          <p class="sub">An interactive view of the ADSI 2024 dataset by gender, age and geography.</p>
+        </div>
+        <div class="meta"><span>Public policy</span><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span></div>
+      </div>
+      <div class="cbody">
+        <div class="parts">
+          <div class="part"><h4>Business problem</h4><p>The ADSI 2024 report holds national data on reported accidental deaths, but in static tables that make patterns hard to see.</p></div>
+          <div class="part"><h4>Objective</h4><p>Make it easy to see which groups and locations carry the highest incidence, to inform where public-safety attention should go.</p></div>
+          <div class="part wide"><h4>Data &amp; methodology</h4><p>ADSI 2024 data cleaned in Power Query with custom sorting. An interactive Power BI dashboard covers total reported deaths, male, female and transgender splits, six age groups, and a state, UT and city map, with DAX measures for gender ratios and highest-incidence locations and filters for location, gender and age.</p></div>
+          <div class="part"><h4>What the dashboard surfaces</h4><ul>
+            <li>Gender ratios across reported deaths.</li>
+            <li>Age groups with the highest share.</li>
+            <li>States, UTs and cities with the highest incidence.</li>
+          </ul></div>
+          <div class="part"><h4>Business recommendations</h4><p>A filterable view that lets policymakers and researchers target awareness and prevention where incidence is highest.</p></div>
+          <div class="part wide"><h4>Business impact</h4><p>Portfolio analysis of public data. No measured impact is claimed.</p></div>
+        </div>
+        <div class="viz">
+          <h4>Dashboard views</h4>
+          <p class="cap">How the data can be cut</p>
+          <div class="big" style="margin-top:0">
+            <div><strong>3</strong><span>gender categories</span></div>
+            <div><strong>6</strong><span>age groups</span></div>
+            <div><strong>3</strong><span>geography levels: state, UT, city</span></div>
+            <div><strong>DAX</strong><span>ratio and ranking measures</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px;margin-top:40px}
+.role{border-top:1px solid var(--line);padding:24px 0}
+.role:first-child{border-top:0;padding-top:0}
+.role h3{font-size:30px}
+.role .when{color:var(--dim);font-size:14px;margin:6px 0 14px}
+.role ul{margin:0;padding-left:18px;color:var(--mute);display:grid;gap:8px}
+.edu{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;align-self:start}
+.edu h3{font-size:26px;margin-bottom:6px}
+.edu p{color:var(--mute);margin:0 0 16px;font-size:15px}
+@media(max-width:860px){.xp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="experience">
+  <div class="wrap">
+    <p class="k">Experience</p>
+    <h2>Insight delivered inside real operations.</h2>
+    <div class="xp">
+      <div class="edu">
+        <h3>B.Tech, Artificial Intelligence</h3>
+        <p>SRM Institute of Science and Technology, Chennai · 2020–2024</p>
+        <h3>Certifications</h3>
+        <p>Data Analysis: SQL, Tableau, Power BI &amp; Excel (Udemy)<br>SQL for Data Science (UC Davis / Coursera)<br>TensorFlow Developer (DeepLearning.AI)</p>
+      </div>
+      <div>
+        <div class="role">
+          <h3>Data Analyst · Highspring</h3>
+          <p class="when">Google cross-workforce program · Jan 2025 – Nov 2026</p>
+          <ul>
+            <li>Designed KPI dashboards and reports across 5+ workstreams, helping leadership spot quality trends and improve oversight.</li>
+            <li>Presented cohort-based insights and recommendations to clients in quarterly business reviews that improved reviewer consistency.</li>
+            <li>Automated end-to-end reporting with Python and SQL, cutting manual effort by about 45% without added headcount.</li>
+            <li>Built evaluation frameworks for 40k+ AI-generated responses a week, using A/B testing and statistical analysis.</li>
+            <li>Received an award for building new workflows and SQL pipelines, and served as a technical interview panelist.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <h3>Backend Developer Intern · UniAcco</h3>
+          <p class="when">Sep 2024 – Dec 2024</p>
+          <ul>
+            <li>Worked on CRM, data pipelines and an Elasticsearch search experience on GCP and Django.</li>
+            <li>Optimised backend APIs, cutting average response time by 20%.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#capabilities{background:var(--bg2);border-block:1px solid var(--line)}
+.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.cap2{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.cap2 h3{font-size:28px;margin-bottom:10px}
+.cap2 p{color:var(--mute);margin:0 0 16px;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;color:var(--ink);background:#1a2e44;border-radius:6px;padding:4px 9px}
+@media(max-width:900px){.caps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="capabilities">
+  <div class="wrap">
+    <p class="k">Capabilities</p>
+    <h2>Commercial thinking, backed by technical depth.</h2>
+    <div class="caps" id="caps"></div>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact h2{font-size:clamp(40px,5.4vw,68px)}
+.clist{display:grid;gap:12px}
+.clist a,.clist div{display:flex;justify-content:space-between;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--ink);text-decoration:none;flex-wrap:wrap}
+.clist a:hover,.clist a:focus-visible{border-color:var(--teal)}
+.clist small{color:var(--dim);font-size:13px}
+.clist span{overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <p class="k">Contact</p>
+      <h2>Have a question your data should answer?</h2>
+      <p class="lead" style="margin-top:18px">Open to Data Analyst, Business Intelligence and Insights roles. Based in Gurugram, available to join immediately.</p>
+    </div>
+    <div class="clist">
+      <div><small>Email</small><span>shouryaprasad118@gmail.com</span></div>
+      <div><small>Phone</small><span>+91 9391792735</span></div>
+      <a href="https://www.linkedin.com/in/shourya-prasad-b0288b22b/"><small>LinkedIn</small><span>linkedin.com/in/shourya-prasad-b0288b22b →</span></a>
+      <a href="https://github.com/shouryapd2002"><small>GitHub</small><span>github.com/shouryapd2002 →</span></a>
+    </div>
+  </div>
+</section>
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>Shourya Prasad · Turning Data Into Decisions.</span><span>Gurugram, India</span></div></footer>
+
+<script>
+{
+const caps=[
+ ["Business intelligence","Executive dashboards and KPI frameworks that leadership actually uses.",["Power BI","DAX","Power Query","Tableau","Looker Studio","Data modelling"]],
+ ["Analysis & insight","From trend to root cause to a recommendation with a number attached.",["Cohort analysis","RFM segmentation","Trend analysis","A/B testing","Statistical analysis","Root cause analysis"]],
+ ["Data foundations","Clean, reconciled, documented data that every report agrees on.",["SQL","PostgreSQL","MySQL","Python","Pandas","Advanced Excel"]],
+ ["Stakeholder communication","Findings framed for decision-makers, not analysts.",["QBR presentations","Requirement gathering","Insight summaries","Cross-functional work"]],
+ ["Automation","Repeatable reporting that frees time for analysis.",["Python automation","ETL pipelines","SQL pipelines","Google Sheets"]],
+ ["AI-enabled analytics","Applying AI where it improves speed and quality of insight.",["LLM evaluation","Gemini","Prompt engineering","RAG"]]
+];
+document.getElementById('caps').innerHTML=caps.map(([t,d,g])=>`<div class="cap2"><h3>${t}</h3><p>${d}</p><div class="tags">${g.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+const svg=document.getElementById('trend');
+const pts=[.18,.22,.30,.34,.36,.38,.42,.46,.52,.58,1,.78,.86,.84,.90,.88,.92,.86,.88,.90];
+function draw(){
+  const w=svg.clientWidth||300,h=150,p=8;
+  const x=i=>p+i*(w-2*p)/(pts.length-1),y=v=>h-18-v*(h-36);
+  const d=pts.map((v,i)=>`${i?'L':'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
+  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  svg.innerHTML=`<defs><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3cc4bf" stop-opacity=".35"/><stop offset="1" stop-color="#3cc4bf" stop-opacity="0"/></linearGradient></defs>
+  ${[0,.5,1].map(g=>`<line x1="${p}" x2="${w-p}" y1="${y(g)}" y2="${y(g)}" stroke="#22374d"/>`).join('')}
+  <path d="${d}L${x(pts.length-1)},${h-18}L${x(0)},${h-18}Z" fill="url(#gf)"/>
+  <path class="ln" d="${d}" fill="none" stroke="#3cc4bf" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="${x(10)}" cy="${y(1)}" r="4" fill="#eaf0f5"/>
+  <text x="${Math.min(x(10)+8,w-110)}" y="${y(1)+4}" fill="#9db0c2" font-size="12">Black Friday peak</text>
+  <text x="${p}" y="${h-2}" fill="#6f849a" font-size="12">Jan 2017</text>
+  <text x="${w-p}" y="${h-2}" fill="#6f849a" font-size="12" text-anchor="end">Aug 2018</text>`;
+}
+const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+}
+</script>
+</body>
+</html>
